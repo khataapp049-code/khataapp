@@ -1,0 +1,3 @@
+# SPA fallback for Cloudflare Pages / Netlify free tiers: deep links like
+# /c/<id> must serve index.html instead of 404.
+/*  /index.html  200

@@ -1,0 +1,33 @@
+खाता · Khata — digital khata for an electronics store
+=====================================================
+
+Read SETUP.md first. The short version:
+
+  1. Install Node 20+ from https://nodejs.org
+  2. Open a terminal in this folder and run:
+
+        npm install
+        npm run dev
+
+  3. Open http://localhost:5173
+
+That is a fully working, offline, ₹0 khata. Nothing else is required.
+
+Optional, when you want a free cloud backup:
+  SETUP.md Part B — connect a Supabase free-tier project (no credit card).
+
+Optional, to put it on the shop phone permanently:
+  SETUP.md Part C — deploy free on Cloudflare Pages, then Add to Home Screen.
+
+Files worth knowing about
+-------------------------
+  SETUP.md              step-by-step: run it, connect Supabase, deploy it, troubleshooting
+  README.md             what the app does and how the code is organised
+  COST.md               every dependency and service, its free-tier limits, ₹0 accounting
+  supabase/schema.sql   paste into Supabase SQL Editor to create the tables + security rules
+  .env.example          optional Supabase config (copy to .env.local)
+
+  npm run dev           run it locally
+  npm run build         production build (service worker + PWA manifest)
+  npm run preview       serve the production build
+  npm test              run the parser / query / sync tests
